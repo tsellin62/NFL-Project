@@ -1,0 +1,1 @@
+This is a three step project for my DSCI class. It contains EDA, Inference, and Prediction. I use scikit learn and statsmodels to apply different statistical models to NFL data, and create a basic model to predict who wins games. 
